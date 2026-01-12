@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#C4B5A5]">
+
+    <header class=" p-[15px]">
+       <div class="max-w-[1440px] p-[20]">
+        <nav class=" flex items-center space-between gap-[650px] p-[10px]">  
+            <a href="./index.html">
+                <h1 class="text-4xl">LOGO</h1>
+            </a>
+             
+
+            <ul class=" flex items-center space-center gap-[25px]"> 
+                <li  class="">
+                    <a href="">Home</a>
+                </li>
+                <li class="">
+                    <a href="">About us</a>
+                </li>
+                <li class="">
+                    <a href="">Portfolio</a>
+                </li>
+               <button  class=" w-[141px] h-[41px] bg-[#FB982F] rounded-[5px]" onclick="Light()" >LightMode</button>
+               <button onclick="Dark()" class="w-[141px] h-[41px] bg-[#000000] rounded-[5px] text-white">DarkMode</button>
+            </ul>
+
+        </nav>
+       </div>
+    </header>
+
+
+    <section class="w-[100%] h-[550px]">
+        <div class="max-w-[1440px] p-[20]">
+
+            <div>
+                <h1 class=" relative text-4xl w-[400px] left-20 top-[50px] ">Work that we produce for our clients</h1>
+                <p class="absolute w-[350px] top-[300px] left-20">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard.</p>
+                <button class= " relative w-[161px] h-[41px] bg-[#FB982F] rounded-[40px] left-20 top-[250px] ">Get more details</button>
+            </div>
+            <img class=" absolute left-[550px] top-[150px]" src="./images/Rectangle 24.png" alt="">
+        </div>
+    </section>
+    <script src="./main.js"></script>
+</body>
+</html>
